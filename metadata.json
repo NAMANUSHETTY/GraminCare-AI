@@ -1,0 +1,6 @@
+{
+  "name": "GraminCare AI",
+  "description": "Proactive ASHA-led rural healthcare platform with unique ID & QR system, bilingual voice navigation (Kannada/English), facility availability tracking, and hospital recommendation engine.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
